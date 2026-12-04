@@ -4,10 +4,7 @@ The O'Connor Command Center is the private web app my family's mail runs through
 
 > **Published as a write-up, not code.** The Command Center reads my family's mail, so its code stays private. Everything shown on this page, every item, date and sender, is invented.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ryanjoconnor/command-center/raw/main/assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="39 commits on day one, 11am to 11pm. 9 sources on one screen, 2 of them inboxes. 15 fields Claude fills in for every item. 3 state files, each with exactly one writer. 0 emails sent, filed or marked read." width="100%">
-</picture>
+<img src="assets/stats.svg" alt="39 commits on day one, 11am to 11pm. 9 sources on one screen, 2 of them inboxes. 15 fields Claude fills in for every item. 3 state files, each with exactly one writer. 0 emails sent, filed or marked read." width="100%">
 
 <details>
 <summary><b>The systems, and the rest of the numbers</b></summary>
@@ -32,10 +29,7 @@ I wanted to see in five seconds which parts of family life need me, and to act o
 
 ## How it works
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ryanjoconnor/command-center/raw/main/assets/run-dark.svg">
-  <img src="assets/run-light.svg" alt="One run, start to finish: Schedule, twice an hour, off the hour. Find new mail: three searches over two inboxes, skipping mail already sorted. Then, inside a sealed box marked Claude Code, headless, with no tools, connectors, settings or memory, on my Claude subscription: Sort, six emails a call, three calls at once, fifteen fields each; and Second look, which closes a to-do only on evidence and merges repeats. Every answer leaves the box through a schema check. Then plain code: Save, rewritten only if something changed; Refresh the rest, calendars, Drive, sheets and the lunch menu, no AI; Share, editor access for me on the household Drive, no email. A dashed bypass: no new mail, Claude never starts." width="100%">
-</picture>
+<img src="assets/run.svg" alt="One run, start to finish: Schedule, twice an hour, off the hour. Find new mail: three searches over two inboxes, skipping mail already sorted. Then, inside a sealed box marked Claude Code, headless, with no tools, connectors, settings or memory, on my Claude subscription: Sort, six emails a call, three calls at once, fifteen fields each; and Second look, which closes a to-do only on evidence and merges repeats. Every answer leaves the box through a schema check. Then plain code: Save, rewritten only if something changed; Refresh the rest, calendars, Drive, sheets and the lunch menu, no AI; Share, editor access for me on the household Drive, no email. A dashed bypass: no new mail, Claude never starts." width="100%">
 
 1. **On a schedule.** A GitHub Actions job runs twice an hour from 6am to 10:30pm, off the hour, because GitHub never started the runs set for :00 and :30.
 2. **Find new mail.** Three Gmail searches over two accounts: the household inbox without promotions, social and account notices; a short list of senders that always count even when Gmail files them as promotions; and, from my own inbox, only what my partner or the household account sends me. Mail already sorted is skipped.
@@ -48,10 +42,7 @@ With no new mail, Claude never starts and nothing is rewritten. [The full write-
 
 ## What the board shows
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ryanjoconnor/command-center/raw/main/assets/sorting-dark.svg">
-  <img src="assets/sorting-light.svg" alt="From email to board. An invented school newsletter, This week at school, with five lines. Claude turns four of them into items: a deadline, return the field trip form, due Thursday; a payment, top up the lunch balance, urgent; an event, early dismissal Wednesday at 12:30; and news, the book fair next week. The fifth line, a store promotion, is dropped as noise. On the board the two to-dos sit under To do, This week, and the event and the news under Worth knowing. Days later a sent reply in the thread shows the form went in, and the second look moves it to My partner handled." width="100%">
-</picture>
+<img src="assets/sorting.svg" alt="From email to board. An invented school newsletter, This week at school, with five lines. Claude turns four of them into items: a deadline, return the field trip form, due Thursday; a payment, top up the lunch balance, urgent; an event, early dismissal Wednesday at 12:30; and news, the book fair next week. The fifth line, a store promotion, is dropped as noise. On the board the two to-dos sit under To do, This week, and the event and the news under Worth knowing. Days later a sent reply in the thread shows the form went in, and the second look moves it to My partner handled." width="100%">
 
 The page leads with the bottom line ("2 late", or "Nothing due today"), then the one most pressing thing, then the week or month on a calendar. Below that, each area of family life (school, sports and camps, the social calendar, home and health) is a card that puts To do beside Worth knowing, most pressing area first. The house and what my partner already handled sit in one folded frame at the bottom.
 
@@ -59,10 +50,7 @@ Rows offer the next step, not just "done": the email, or the site where the work
 
 ## One writer per file
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ryanjoconnor/command-center/raw/main/assets/writers-dark.svg">
-  <img src="assets/writers-light.svg" alt="One writer per file. Three writers, each with one arrow to its own file in a private blob store. The scheduled job writes inbox.json, the sorted mail and items. A refresh, the job's or my Refresh link, writes live.json: calendars, Drive and lunch. My taps write marks.json: done, dismiss, hide, added to calendar, upkeep ticks. A crossed-out line shows the scheduled job never writes what I tapped. The board reads all three files on every page load." width="100%">
-</picture>
+<img src="assets/writers.svg" alt="One writer per file. Three writers, each with one arrow to its own file in a private blob store. The scheduled job writes inbox.json, the sorted mail and items. A refresh, the job's or my Refresh link, writes live.json: calendars, Drive and lunch. My taps write marks.json: done, dismiss, hide, added to calendar, upkeep ticks. A crossed-out line shows the scheduled job never writes what I tapped. The board reads all three files on every page load." width="100%">
 
 The state is three JSON files in a private store, split by who writes them, not by what they hold. The sorting job never touches what I tapped, my taps never touch the sorted mail, and the Refresh link on the page re-reads the calendars and documents without sorting anything. The board builds itself from all three on every page load.
 

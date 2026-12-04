@@ -446,9 +446,8 @@ def sorting(theme):
 if __name__ == "__main__":
     out = pathlib.Path(OUT)
     write(out / "hero.svg", hero())
-    for th in ("light", "dark"):
-        write(out / f"stats-{th}.svg", stats(th))
-        write(out / f"run-{th}.svg", run(th))
-        write(out / f"writers-{th}.svg", writers(th))
-        write(out / f"sorting-{th}.svg", sorting(th))
+    write_themed(out / "stats.svg", stats)
+    write_themed(out / "run.svg", run)
+    write_themed(out / "writers.svg", writers)
+    write_themed(out / "sorting.svg", sorting)
     print("wrote", sorted(p.name for p in out.glob("*.svg")))
