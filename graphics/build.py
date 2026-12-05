@@ -126,19 +126,6 @@ def hero():
 
 # ---------------------------------------------------------------- stats
 
-def stats(theme):
-    return stat_strip(theme, [
-        ("39", None, ["commits on day one,", "11am to 11pm"]),
-        ("9", None, ["sources on one screen,", "2 of them inboxes"]),
-        ("15", None, ["fields Claude fills in", "for every item"]),
-        ("3", None, ["state files, each with", "exactly one writer"]),
-        ("0", None, ["emails sent, filed", "or marked read"]),
-    ], title="The Command Center at a glance",
-        desc="39 commits on the first day, 11am to 11pm. 9 sources on one screen, 2 of them inboxes. 15 fields Claude fills in "
-             "for every item. 3 state files, each with exactly one writer. 0 emails sent, filed or marked read.")
-
-
-# ---------------------------------------------------------------- one run
 
 STATIONS = [
     ("Schedule", ["Twice an hour,", "off the hour"], False),
@@ -446,7 +433,6 @@ def sorting(theme):
 if __name__ == "__main__":
     out = pathlib.Path(OUT)
     write(out / "hero.svg", hero())
-    write_themed(out / "stats.svg", stats)
     write_themed(out / "run.svg", run)
     write_themed(out / "writers.svg", writers)
     write_themed(out / "sorting.svg", sorting)

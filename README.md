@@ -4,10 +4,8 @@ The O'Connor Command Center is the private web app my family's mail runs through
 
 > **Published as a write-up, not code.** The Command Center reads my family's mail, so its code stays private. Everything shown on this page, every item, date and sender, is invented.
 
-<img src="assets/stats.svg" alt="39 commits on day one, 11am to 11pm. 9 sources on one screen, 2 of them inboxes. 15 fields Claude fills in for every item. 3 state files, each with exactly one writer. 0 emails sent, filed or marked read." width="100%">
-
 <details>
-<summary><b>The systems, and the rest of the numbers</b></summary>
+<summary><b>The systems, and the details</b></summary>
 
 | | |
 |---|---|
