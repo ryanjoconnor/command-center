@@ -13,15 +13,13 @@ text{font-family:'Hanken','Helvetica Neue',Arial,sans-serif;}
 </filter><clipPath id='c'><rect width='1280' height='600' rx='28'/></clipPath></defs>
 <g clip-path='url(#c)'><rect width='1280' height='600' fill='#1f4d3d'/><rect width='1280' height='600' filter='url(#grain)'/></g>
 <rect x='.5' y='.5' width='1279' height='599' rx='28' fill='none' stroke='#f1efea' stroke-opacity='.10'/>
-<text x="72" y="78" font-size="15" font-weight="700" fill="#f1efea" text-anchor="start" letter-spacing="2.4">AI AGENTS I BUILT</text>
-<text x="72" y="128" font-size="17" font-weight="700" fill="#f1efea" text-anchor="start" letter-spacing="2.6" opacity="0.82">FAMILY</text>
-<line x1='72' y1='148' x2='552' y2='148' stroke='#f1efea' stroke-opacity='.28'/>
-<text x="66" y="226" font-size="70" font-weight="600" fill="#f1efea" text-anchor="start" letter-spacing="-3">O’Connor</text>
-<text x="66" y="292" font-size="70" font-weight="600" fill="#f1efea" text-anchor="start" letter-spacing="-3">Command Center</text>
-<text x="72" y="350" font-size="33" font-weight="400" fill="#f1efea" text-anchor="start" opacity="0.74">Turns a household inbox into</text>
-<text x="72" y="395" font-size="33" font-weight="400" fill="#f1efea" text-anchor="start" opacity="0.74">what needs me, and by when.</text>
-<text x="60" y="548" font-size="156" font-weight="700" fill="#f1efea" text-anchor="start" letter-spacing="-7">04</text>
-<text x="236" y="536" font-size="17" font-weight="500" fill="#f1efea" text-anchor="start" opacity="0.5">ryanjoconnor.com</text>
+<text x="72" y="149" font-size="15" font-weight="700" fill="#f1efea" text-anchor="start" letter-spacing="2.4">AI AGENTS I BUILT</text>
+<text x="72" y="199" font-size="17" font-weight="700" fill="#f1efea" text-anchor="start" letter-spacing="2.6" opacity="0.82">FAMILY</text>
+<line x1='72' y1='219' x2='552' y2='219' stroke='#f1efea' stroke-opacity='.28'/>
+<text x="66" y="297" font-size="70" font-weight="600" fill="#f1efea" text-anchor="start" letter-spacing="-3">O’Connor</text>
+<text x="66" y="363" font-size="70" font-weight="600" fill="#f1efea" text-anchor="start" letter-spacing="-3">Command Center</text>
+<text x="72" y="421" font-size="33" font-weight="400" fill="#f1efea" text-anchor="start" opacity="0.74">Turns a household inbox into</text>
+<text x="72" y="466" font-size="33" font-weight="400" fill="#f1efea" text-anchor="start" opacity="0.74">what needs me, and by when.</text>
 <text x="652" y="84" font-size="13.5" font-weight="700" fill="#f1efea" text-anchor="start" letter-spacing="2.2" opacity="0.6">THE SHARED INBOX</text>
 <rect x='652' y='100' width='232' height='420' rx='16' fill='#f1efea' fill-opacity='.07' stroke='#f1efea' stroke-opacity='.16'/>
 <text x="670" y="132" font-size="16" font-weight="600" fill="#f1efea" text-anchor="start" opacity="0.92">Inbox</text>

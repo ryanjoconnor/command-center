@@ -116,7 +116,7 @@ def hero():
                  f"stroke='{p}' stroke-opacity='.5' stroke-width='1.6' stroke-dasharray='3 4'/>"
                  f"<circle cx='{fx-6}' cy='{ty}' r='3' fill='{p}' fill-opacity='.8'/></g>")
     return agent_hero(card=CARD, eyebrow_fill=PAPER, label="FAMILY", name=["O’Connor", "Command Center"], name_size=70,
-                      subtitle=["Turns a household inbox into", "what needs me, and by when."], numeral="04",
+                      subtitle=["Turns a household inbox into", "what needs me, and by when."],
                       right="\n".join(b), css=css,
                       title="O'Connor Command Center: turns a household inbox into what needs me, and by when.",
                       desc="On the left, the shared household inbox with every email already read. Four of the emails are picked out and "
